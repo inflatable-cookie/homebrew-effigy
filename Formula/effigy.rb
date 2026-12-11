@@ -2,25 +2,25 @@ class Effigy < Formula
   desc "Unified task runner for monorepos and nested workspaces"
   homepage "https://github.com/inflatable-cookie/effigy"
   license "MIT"
-  version "0.18.0"
+  version "0.18.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/inflatable-cookie/effigy/releases/download/v0.18.0/effigy-aarch64-apple-darwin"
-      sha256 "e54d78897cd0b7c85de925b433d9076e2a9c0818d91318b33540d92171261e7f"
+      url "https://github.com/inflatable-cookie/effigy/releases/download/v0.18.1/effigy-aarch64-apple-darwin"
+      sha256 "6fe0c2306b14832cb8055d5dedf67a38514ffc4c64f2af262fd9fcdd739112d7"
     elsif Hardware::CPU.intel?
-      url "https://github.com/inflatable-cookie/effigy/releases/download/v0.18.0/effigy-x86_64-apple-darwin"
-      sha256 "8b6aa433b5facdc7e5db11d54593681f86b3d935310a878e04a3c22f8b10832c"
+      url "https://github.com/inflatable-cookie/effigy/releases/download/v0.18.1/effigy-x86_64-apple-darwin"
+      sha256 "df1bd7e5836e59103b653c6999a020a6a9591b34bf256171205141b42e59a8b2"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/inflatable-cookie/effigy/releases/download/v0.18.0/effigy-x86_64-unknown-linux-gnu"
-      sha256 "610362d2b53e57c6cbd242226ea767550ac2343a327844abbc4ba83e855f4f13"
+      url "https://github.com/inflatable-cookie/effigy/releases/download/v0.18.1/effigy-x86_64-unknown-linux-gnu"
+      sha256 "00dcca5f055594fb950f1bb7f9e805b26d2c6d8f455d7fea6513970f6cbbaf1b"
     elsif Hardware::CPU.arm?
-      url "https://github.com/inflatable-cookie/effigy/releases/download/v0.18.0/effigy-aarch64-unknown-linux-gnu"
-      sha256 "947d6fa3d4f4d355bf7d9c39ea3a556c40d1dafa8c18f9af667091056a49b794"
+      url "https://github.com/inflatable-cookie/effigy/releases/download/v0.18.1/effigy-aarch64-unknown-linux-gnu"
+      sha256 "e986a49378c3ca10b48f3704a173c740dd7a8180790bd38b3caf0eced0ce60b5"
     end
   end
 
